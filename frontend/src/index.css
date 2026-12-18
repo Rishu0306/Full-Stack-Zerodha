@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+.nav-link{
+  margin-left: 40px;
+}
+.universe-logo {
+  width: 150px;
+  height: 50px;
+  object-fit: contain;
+}
+
+#supportHero {
+  background-color: rgb(56, 126, 209);
+  color: white;
+  padding: 40px 0;
+  height:500px;
+}
+
+#supportHero a,li {
+  color: black;
+  font-size: 18px !important;
+  line-height: 1.5;
+}
+
+#supportWrapper {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  width:1000px;
+}
+#supportWrapper{
+  
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  width:1000px;
+}
+
+#supportHero h1 {
+  font-size: 28px;
+  font-weight: 400;
+}
+
+#supportHero h2 {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+#supportHero p {
+  font-size: 18px;
+}
+
+#supportHero input {
+  font-size: 18px;
+  padding: 10px;
+}
